@@ -1,7 +1,7 @@
 {
   "dealership": "Ocean Park Ford Sales Ltd",
-  "generated_at": "2026-12-10T18:35:49",
-  "vehicle_count": 13,
+  "generated_at": "2026-12-10T18:41:07",
+  "vehicle_count": 15,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -73,14 +73,26 @@
     },
     {
       "name": "New2026\n\t\t\t\t\t\t\t\tFord",
-      "vin": "3FTTW8B34TRB52577",
-      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/new/527a85c7a1ef.html",
+      "vin": "3FMCR9BN3TRF41849",
+      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/new/d3e01dbb5cd7.html",
       "condition": "new"
     },
     {
       "name": "New2026\n\t\t\t\t\t\t\t\tFord",
-      "vin": "3FTTW8J35TRB66716",
-      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/new/a4b5a6b30d71.html",
+      "vin": "3FTTW8J37TRB71867",
+      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/new/7600621097e1.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026\n\t\t\t\t\t\t\t\tFord",
+      "vin": "3FMTK3SU0TMA30198",
+      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/new/41c00e64dedc.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
+      "vin": "3FMCR9CN7VRE05242",
+      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/new/6b766d03730d.html",
       "condition": "new"
     }
   ]
