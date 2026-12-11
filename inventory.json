@@ -1,26 +1,26 @@
 {
   "dealership": "Ocean Park Ford Sales Ltd",
-  "generated_at": "2026-11-18T21:42:30",
+  "generated_at": "2026-12-10T18:35:49",
   "vehicle_count": 13,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Used2021\n\t\t\t\t\t\t\t\tFord",
-      "vin": "3FMCR9C6XMRA52289",
-      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/used/4c7fb2abfcf6.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2021\n\t\t\t\t\t\t\t\tToyota",
-      "vin": "5TFDZ5BN2MX057357",
-      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/used/0ee4c6edf4ab.html",
+      "name": "Used2018\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FMCU9J98JUB29838",
+      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/used/bfb77b10236b.html",
       "condition": "used"
     },
     {
       "name": "Used2022\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FTEW1EP2NKE59039",
       "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/used/d956eab86cef.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2022\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FT6W1EV9NWG06744",
+      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/used/a0cf8bb73391.html",
       "condition": "used"
     },
     {
@@ -31,26 +31,26 @@
     },
     {
       "name": "Used2023\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FTEW1EP5PFC12190",
-      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/used/f185276c3611.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2023\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FTFW1E81PFC72223",
       "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/used/75e96ae7d66c.html",
       "condition": "used"
     },
     {
       "name": "Used2023\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FTEW1EPXPKD63999",
-      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/used/2c025d3b95f9.html",
+      "vin": "1FTVW1ELXPWG12257",
+      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/used/e3e393372f08.html",
       "condition": "used"
     },
     {
       "name": "Used2023\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FTVW1ELXPWG12257",
-      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/used/e3e393372f08.html",
+      "vin": "3FMTK3S55PMB07565",
+      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/used/d6534398987b.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2024\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FT8W3BM8REE68027",
+      "url": "https://willyml1979-dotcom.github.io/ocean-park-ford-sales-ltd-mirror/used/71eafe297705.html",
       "condition": "used"
     },
     {
